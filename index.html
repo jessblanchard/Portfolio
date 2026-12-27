@@ -28,6 +28,20 @@
 <meta name="twitter:image:alt" content="An oxblood wave with brass edges on a midnight blue background">
 <link rel="stylesheet" href="assets/site.css">
 <script defer src="assets/nav.js"></script>
+<style>
+.impact .wrap{display:grid;grid-template-columns:43% 50%;gap:7%}
+.impact h2{font-size:clamp(39px,4vw,57px);text-wrap:balance}
+.impact em{display:block}
+.impact .examples h3{margin:0 0 10px;font:700 13px/1.55 'DM Sans',sans-serif;color:var(--gold);letter-spacing:.14em;text-transform:uppercase}
+.impact .examples p{margin:0;max-width:none;text-wrap:pretty}
+.impact .examples>div+div{margin-top:24px;border-top:1px solid #eac59366;padding-top:24px}
+@media(max-width:940px){
+  .impact .wrap{grid-template-columns:minmax(0,1fr);gap:32px}
+  .impact h2{font-size:clamp(34px,10vw,44px);max-width:23ch}
+  .impact em{display:inline}
+  .impact .examples h3{font-size:12px}
+}
+</style>
 </head>
 <body>
 <a href="#main" class=skip>Skip to content</a><header><div class=wrap><a href="index.html" class=logo>Jessica Blanchard</a><button id=menu aria-expanded=false aria-controls=nav>Menu ☰</button><nav id=nav aria-label="Primary"><a class="" href="#expertise">Expertise</a><div class="group"><a class="" href="#work">Selected work</a><button aria-label="Toggle Selected work" aria-controls="work-menu" aria-expanded=false></button><div hidden class=drop id="work-menu"><a class="" href="oncology-digital-strategy.html">Oncology digital experience strategy</a><a class="" href="experience-system-development.html">Experience system development</a><a class="" href="floodlight-ms.html">Floodlight MS</a><a class="" href="nih.html">NIH Office of Technology Transfer</a><a class="" href="my-work.html">View all selected work →</a></div></div><div class="group"><a class="" href="#ideas">Perspectives</a><button aria-label="Toggle Perspectives" aria-controls="ideas-menu" aria-expanded=false></button><div hidden class=drop id="ideas-menu"><a class="" href="beyond-the-design-system.html">Beyond the design system</a><a class="" href="experience-intelligence.html">The case for experience intelligence</a><a class="" href="designing-for-oncology.html">Designing for complexity in oncology</a><a class="" href="ux-leadership-and-ai.html">The future of UX leadership in an AI-enabled world</a><a class="" href="perspectives.html">View all perspectives →</a></div></div><a class="" href="#about">About</a><a class="contact" href="#contact">Get in touch</a></nav></div></header><main id=main tabindex=-1><section class="dark hero"><div class=wrap><small>Healthcare UX strategy</small><h1>Designing the systems <br>behind <em>better digital <br>experiences.</em></h1><p>I help oncology teams turn research into design decisions they can reuse across brands, audiences and channels.</p><a class="cta" href="#work">Explore selected work <span>↓</span></a></div></section>
@@ -39,7 +53,12 @@
 
 <section id=expertise class="block wrap"><div class=line><h2>How I work</h2><small>Experience systems &amp; intelligence</small></div><div class=three><div><small>01　 /　 Strategy</small><h3>Clarify the decision</h3><p>Identify what patients and clinicians need to understand, then organize the experience around those questions.</p></div><div><small>02　 /　 Systems</small><h3>Make it repeatable</h3><p>Build accessible components and document when to use them, where they fit and when to make an exception.</p></div><div><small>03　 /　 Intelligence</small><h3>Learn across projects</h3><p>Use research, competitive reviews and performance data to decide which patterns to keep, change or retire.</p></div></div></section>
 
-<section class="red block"><div class="wrap split"><div><small class=kicker>Experience &amp; impact</small><h2>Making complex information easier to use</h2></div><p class=summary>In oncology, I mapped how patients and clinicians find information for their cancer type. For Floodlight MS, my team gave clinicians a dedicated page while keeping the homepage focused on people living with MS.</p></div></section>
+<section class="red block impact" aria-labelledby="impact-title"><div class=wrap><div><small class=kicker>Experience &amp; impact</small><h2 id="impact-title">Shortening the distance between scientific advances <em>and patient impact.</em></h2></div>
+<div class=examples>
+<div><h3>Strategic direction</h3><p>When an oncology brand expanded across multiple tumor types, I shaped a digital strategy that helped patients and clinicians navigate increasingly complex information.</p></div>
+<div><h3>Scalable infrastructure</h3><p>For a new brand launch, I developed a modular experience system designed to accommodate years of evolving clinical evidence, content and business needs.</p></div>
+<div><h3>Operational leadership</h3><p>When ambitious timelines stretched team capacity, I coached creative teams to rethink established workflows, unlocking efficiencies through the tools they already had.</p></div>
+</div></div></section>
 
 <section id=work class="block wrap"><div class=line><h2>Selected work</h2><a class="link" href="my-work.html">View all work →</a></div><div class=project><a aria-label="Open Oncology digital experience strategy" href="oncology-digital-strategy.html"><div class="art special alt"><span>Strategy</span></div></a><div><small>Oncology</small><h3><a class="" href="oncology-digital-strategy.html">Oncology digital experience strategy</a></h3><p>I compared how oncology websites guide patients and clinicians, then used those findings to plan navigation and launch content across a portfolio.</p><a class="link" href="oncology-digital-strategy.html">Read case study →</a></div></div><div class=project><a aria-label="Open Experience system development" href="experience-system-development.html"><div class="art special "><span>Systems</span></div></a><div><small>Oncology</small><h3><a class="" href="experience-system-development.html">Experience system development</a></h3><p>I built a Figma library and used it to wireframe a clinical website for healthcare professionals, from study results to dosing and safety information.</p><a class="link" href="experience-system-development.html">Read case study →</a></div></div><div class=project><a aria-label="Open Floodlight MS" href="floodlight-ms.html"><div class="art"><img src="assets/floodlight.webp" alt="Floodlight MS design"></div></a><div><small>Digital health</small><h3><a class="" href="floodlight-ms.html">Floodlight MS</a></h3><p>Expanding a small introductory site into a mobile-first resource for people living with multiple sclerosis.</p><a class="link" href="floodlight-ms.html">Read case study →</a></div></div></section>
 
