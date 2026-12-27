@@ -234,3 +234,9 @@ body:has(dialog[open]){overflow:hidden}
 .organizations img{width:min(100%,calc(var(--size)*.79));height:36px}
 }
 #organizations-title{scroll-margin-top:36px}
+@media(min-width:941px){.organizations li:nth-last-child(2):nth-child(4n+1){grid-column:2}}
+@media(min-width:641px) and (max-width:940px){
+.organizations ul{grid-template-columns:repeat(6,minmax(0,1fr))}
+.organizations li{grid-column:span 2}
+.organizations li:nth-last-child(2):nth-child(3n+1){grid-column:2/span 2}
+}
