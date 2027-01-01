@@ -240,3 +240,13 @@ body:has(dialog[open]){overflow:hidden}
 .organizations li{grid-column:span 2}
 .organizations li:nth-last-child(2):nth-child(3n+1){grid-column:2/span 2}
 }
+
+@media(min-width:941px){
+  .organizations ul{grid-template-columns:repeat(8,minmax(0,1fr))}
+  .organizations li{grid-column:span 2}
+  .organizations li:nth-last-child(3):nth-child(4n+1){grid-column:2/span 2}
+  .organizations li:nth-last-child(2):nth-child(4n+1){grid-column:3/span 2}
+}
+@media(max-width:640px){
+  .organizations li:last-child:nth-child(odd){grid-column:1/-1}
+}
